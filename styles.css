@@ -1,0 +1,14 @@
+form {
+	display: flex;
+	gap: 2rem;
+}
+
+.form-group-left,
+.form-group-right {
+	display: flex;
+	flex-direction: column;
+}
+
+button {
+	display: flex;
+}
