@@ -1,6 +1,13 @@
 form {
 	display: flex;
 	gap: 2rem;
+	flex-direction: column;
+}
+
+.form-columns {
+	display: flex;
+	flex-direction: row;
+	gap: 2rem;
 }
 
 .form-group-left,
@@ -9,6 +16,4 @@ form {
 	flex-direction: column;
 }
 
-button {
-	display: flex;
-}
+button (
