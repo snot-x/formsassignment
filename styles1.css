@@ -1,0 +1,58 @@
+/* Whole page layout */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT side */
+.left-panel {
+    flex: 1;
+    background-image: url("./imgs/leaves.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Dark grey translucent banner with odin logo */
+.logo-banner {
+    position: absolute;
+    top: 20%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+/* RIGHT side */
+.right-panel {
+    flex: 1.3;
+    padding: 2rem 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Existing form CSS works fine */
+form {
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+}
+
+.form-columns {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.form-group-left,
+.form-group-right {
+    display: flex;
+    flex-direction: column;
+}
+
